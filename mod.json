@@ -1,16 +1,13 @@
 {
-	"geode": "5.0.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"ios": "2.2091"
 	},
-	"id": "yourname.auto-deco",
+	"id": "zrelie.auto-deco",
 	"name": "Auto Deco",
 	"version": "v1.0.0",
-	"developer": "YourName",
-	"description": "One-click layout decoration with presets like Slaughterhouse and Acheron.",
+	"developer": "Zrelie",
+	"description": "One-click layout decoration with presets. Based on trollwithglasses/auto-deco (MIT).",
 	"tags": ["editor", "utility", "customization"],
 	"settings": {
 		"ui-title": {
